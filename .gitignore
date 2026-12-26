@@ -1,0 +1,17 @@
+# Personal financial data
+expense_data.json
+monthly_budget.json
+savings_goal.json
+password.json
+
+# Generated reports
+transactions_report.csv
+expense_report.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
